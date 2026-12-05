@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="116" viewBox="0 0 840 116" role="img" aria-label="Kurisu, Rust, Linux, Windows">
+  <defs>
+    <linearGradient id="wash-kurisu" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.14"/>
+      <stop offset="42%" stop-color="#a855f7" stop-opacity="0.03"/>
+      <stop offset="100%" stop-color="#09080e" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <!-- Outer dossier plate -->
+  <rect x="0.5" y="0.5" width="839" height="115" fill="#09080e" stroke="#3b3257" stroke-width="1"/>
+  <rect x="1" y="1" width="838" height="114" fill="url(#wash-kurisu)"/>
+  <!-- Left semantic accent bar -->
+  <rect x="1" y="1" width="3.5" height="114" fill="#a855f7"/>
+
+  <!-- Left worldline spine rail -->
+  <line x1="152" y1="12" x2="152" y2="104" stroke="#3b3257" stroke-width="0.9" opacity="0.75"/>
+  <line x1="28" y1="10" x2="28" y2="106" stroke="#3b3257" stroke-width="1" stroke-dasharray="2 3"/>
+  <path d="M 28 52 C 28 30, 38 18, 60 16" fill="none" stroke="#a855f7" stroke-width="1" opacity="0.48"/>
+  <circle cx="28" cy="58" r="6" fill="#09080e" stroke="#3b3257" stroke-width="1.1"/>
+  <circle cx="28" cy="58" r="2.8" fill="#a855f7"/>
+
+  <!-- Index number and worldline divergence coordinate -->
+  <text x="50" y="51" font-family="'Courier New', 'Noto Sans Mono', 'Liberation Mono', monospace" font-size="20" fill="#f0eef7">01</text>
+  <text x="50" y="75" font-family="'Courier New', 'Noto Sans Mono', 'Liberation Mono', monospace" font-size="12.5" letter-spacing="0.4" fill="#a855f7">1.048596</text>
+
+  <!-- Subtle trajectory watermark -->
+  <path d="M 445 14 C 510 26, 568 12, 644 26" fill="none" stroke="#3b3257" stroke-width="0.9" stroke-dasharray="3 5" opacity="0.22"/>
+
+  <!-- Program title and description -->
+  <text x="172" y="42" font-family="Baskerville, 'Palatino Linotype', 'Book Antiqua', Georgia, 'Noto Serif', 'Liberation Serif', serif" font-size="22" fill="#f0eef7">Kurisu<tspan fill="#a855f7">.</tspan></text>
+  <text x="172" y="70" font-family="'Trebuchet MS', 'Segoe UI', 'Noto Sans', sans-serif" font-size="15" fill="#aba8ba">Anime tracker for AniList with playback detection,</text>
+  <text x="172" y="92" font-family="'Trebuchet MS', 'Segoe UI', 'Noto Sans', sans-serif" font-size="15" fill="#aba8ba">seasonal browsing, and Discord Rich Presence</text>
+
+  <!-- Right telemetry plate: language & platform -->
+  <line x1="652" y1="12" x2="652" y2="104" stroke="#3b3257" stroke-width="0.9" opacity="0.75"/>
+
+  <rect x="672" y="23" width="144" height="30" fill="#12101c" stroke="#5a358a" stroke-width="1"/>
+  <circle cx="688" cy="38" r="3.6" fill="#a855f7"/>
+  <text x="701" y="42.5" font-family="'Courier New', 'Noto Sans Mono', 'Liberation Mono', monospace" font-size="12.5" letter-spacing="0.4" fill="#f0eef7">Rust</text>
+
+  <text x="672" y="79" font-family="'Trebuchet MS', 'Segoe UI', 'Noto Sans', sans-serif" font-size="13" fill="#aba8ba">Linux, Windows</text>
+
+  <!-- Subtle corner registration tick & open glyph -->
+  <path d="M 816 105 H 829 V 92" fill="none" stroke="#3b3257" stroke-width="1" opacity="0.75"/>
+  <path d="M 808 79 L 816 71 M 811 71 H 816 V 76" fill="none" stroke="#a855f7" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

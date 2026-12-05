@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="122" viewBox="0 0 840 122" role="img" aria-label="Join the Discord">
+  <defs>
+    <linearGradient id="disc-bg" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#120b21"/>
+      <stop offset="50%" stop-color="#09080e"/>
+      <stop offset="100%" stop-color="#08161e"/>
+    </linearGradient>
+    <style>
+      .relay-dot { animation: relayPulse 3.4s ease-in-out infinite; }
+      .relay-wave {
+        stroke-dasharray: 24 260;
+        stroke-dashoffset: 284;
+        animation: relaySweep 5.5s linear infinite;
+      }
+      @keyframes relayPulse {
+        0%, 100% { opacity: 0.6; }
+        50% { opacity: 1.0; }
+      }
+      @keyframes relaySweep {
+        0% { stroke-dashoffset: 284; }
+        100% { stroke-dashoffset: 0; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .relay-dot, .relay-wave { animation: none; opacity: 0.9; }
+        .relay-wave { stroke-dashoffset: 130; opacity: 0.55; }
+      }
+    </style>
+  </defs>
+
+  <!-- Outer archival relay plate -->
+  <rect x="0.5" y="0.5" width="839" height="121" fill="url(#disc-bg)" stroke="#3b3257" stroke-width="1"/>
+  <path d="M 10 22 V 10 H 22 M 818 10 H 830 V 22 M 10 100 V 112 H 22 M 818 112 H 830 V 100" fill="none" stroke="#56eef0" stroke-width="1.15" opacity="0.78"/>
+
+  <!-- Left channel header and copy -->
+  <circle cx="33" cy="28" r="3.4" fill="#56eef0" class="relay-dot"/>
+  <text x="45" y="32" font-family="'Trebuchet MS', 'Segoe UI', 'Noto Sans', sans-serif" font-size="12" letter-spacing="2.0" fill="#aba8ba">LAB RELAY<tspan fill="#b668f7">  /  </tspan><tspan fill="#b668f7">OPEN CHANNEL</tspan></text>
+
+  <text x="28" y="68" font-family="Baskerville, 'Palatino Linotype', 'Book Antiqua', Georgia, 'Noto Serif', 'Liberation Serif', serif" font-size="28" fill="#f0eef7">Join the Discord</text>
+  <text x="28" y="96" font-family="'Trebuchet MS', 'Segoe UI', 'Noto Sans', sans-serif" font-size="14" fill="#aba8ba">Get setup help, report a bug, or follow releases</text>
+
+  <!-- Right subtle signal convergence motif -->
+  <g fill="none" stroke-linecap="round">
+    <path d="M 438 61 C 482 40, 520 82, 566 61 C 590 50, 608 58, 626 61" stroke="#3b3257" stroke-width="1" stroke-dasharray="3 4"/>
+    <path d="M 438 61 C 484 78, 524 44, 568 61 C 592 70, 610 62, 626 61" stroke="#b668f7" stroke-width="1.25" opacity="0.8"/>
+    <path d="M 438 61 C 484 78, 524 44, 568 61 C 592 70, 610 62, 626 61" stroke="#56eef0" stroke-width="1.7" class="relay-wave"/>
+    <circle cx="438" cy="61" r="3.2" fill="#09080e" stroke="#b668f7" stroke-width="1.1"/>
+  </g>
+
+  <!-- Sharp cornered CTA button plate -->
+  <rect x="634" y="36" width="176" height="44" fill="#0b161d" stroke="#56eef0" stroke-width="1.15"/>
+  <rect x="635" y="37" width="3.5" height="42" fill="#56eef0"/>
+  <text x="652" y="62.5" font-family="'Courier New', 'Noto Sans Mono', 'Liberation Mono', monospace" font-size="13" letter-spacing="1.2" fill="#f0eef7">OPEN INVITE</text>
+  <path d="M 787 62 L 795 54 M 790 54 H 795 V 59" fill="none" stroke="#56eef0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Bottom coordinate stamp -->
+  <text x="810" y="103" text-anchor="end" font-family="'Courier New', 'Noto Sans Mono', 'Liberation Mono', monospace" font-size="12" letter-spacing="1.0" fill="#56eef0" opacity="0.85">WORLDLINE 1.048596</text>
+</svg>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="94" height="32" viewBox="0 0 94 32" role="img" aria-label="INSTALL">
+  <rect x="0.5" y="6.5" width="93" height="25" fill="#0b161d" stroke="#56eef0" stroke-width="1"/>
+  <rect x="1" y="7" width="3" height="24" fill="#56eef0"/>
+  <text x="12" y="23.2" font-family="'Courier New', 'Noto Sans Mono', 'Liberation Mono', monospace" font-size="12" letter-spacing="0.7" fill="#f0eef7">INSTALL</text>
+  <path d="M 76 23 L 84 15 M 79 15 H 84 V 20" fill="none" stroke="#56eef0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

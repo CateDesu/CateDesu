@@ -55,7 +55,7 @@ def get_token() -> str:
             return out
     except Exception:
         pass
-    raise SystemExit("No GitHub token found in PROFILE_TOKEN, GITHUB_TOKEN, or gh auth.")
+    raise SystemExit("No GitHub token found in PROFILE_TOKEN, GITHUB_TOKEN, GH_TOKEN, or gh auth.")
 
 
 def fetch_calendar(login: str, token: str) -> dict:
@@ -152,7 +152,6 @@ def render_svg(calendar: dict) -> str:
         for r, name in weekday_rows
     ]
 
-    # Bottom legend swatches aligned to x=812
     legend_levels = ["NONE", "FIRST_QUARTILE", "SECOND_QUARTILE", "THIRD_QUARTILE", "FOURTH_QUARTILE"]
     legend_rects = []
     swatch_x0 = 708.0

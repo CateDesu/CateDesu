@@ -12,11 +12,9 @@
   </defs>
   <rect x="0.5" y="0.5" width="839" height="91" fill="url(#hdr-bg)" stroke="#3b3257" stroke-width="1"/>
 
-  <!-- Eyebrow & Kurisu serif section heading -->
   <text x="24" y="25" font-family="'Trebuchet MS', 'Segoe UI', 'Noto Sans', sans-serif" font-size="12" letter-spacing="2.0" fill="#aba8ba">WORLDLINE OBSERVATION LOG<tspan fill="#b668f7">  /  </tspan><tspan fill="#b668f7">ACTIVE BRANCHES</tspan></text>
   <text x="24" y="65" font-family="Baskerville, 'Palatino Linotype', 'Book Antiqua', Georgia, 'Noto Serif', 'Liberation Serif', serif" font-size="32" fill="#f0eef7">Programs<tspan fill="#56eef0">.</tspan></text>
 
-  <!-- Right-side minimalist worldline bifurcation diagram -->
   <g transform="translate(-18 9)" fill="none" stroke-linecap="round">
     <path d="M 556 44 H 639 M 649 44 H 828" stroke="#b668f7" stroke-width="1.45"/>
     <path d="M 648 41 C 680 34, 706 26, 748 26 H 824" stroke="#6f45a6" stroke-width="1.1" stroke-dasharray="3 4"/>
@@ -28,7 +26,6 @@
   </g>
   <text x="816" y="25" text-anchor="end" font-family="'Courier New', 'Noto Sans Mono', 'Liberation Mono', monospace" font-size="12" letter-spacing="1.0" fill="#56eef0">DIVERGENCE 1.048xxx</text>
 
-  <!-- Hairline bottom divider with violet-cyan anchor -->
   <line x1="24" y1="80" x2="816" y2="80" stroke="#3b3257" stroke-width="1"/>
   <line x1="24" y1="80" x2="112" y2="80" stroke="url(#hdr-accent)" stroke-width="2"/>
 </svg>

@@ -1,6 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="112" height="32" viewBox="0 0 112 32" role="img" aria-label="DOWNLOADS">
-  <rect x="0.5" y="6.5" width="111" height="25" fill="#0b161d" stroke="#56eef0" stroke-width="1"/>
-  <rect x="1" y="7" width="3" height="24" fill="#56eef0"/>
-  <text x="12" y="23.2" font-family="'Courier New', 'Noto Sans Mono', 'Liberation Mono', monospace" font-size="12" letter-spacing="0.7" fill="#f0eef7">DOWNLOADS</text>
-  <path d="M 94 23 L 102 15 M 97 15 H 102 V 20" fill="none" stroke="#56eef0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="40" role="img" aria-label="Downloads">
+  <style>
+    text { font: 14px 'Trebuchet MS', 'Segoe UI', 'Noto Sans', sans-serif; fill: #80f3ff }
+    @media (max-width: 140px) {
+      .link text { font-size: 12px }
+    }
+  </style>
+  <rect width="100%" height="40" fill="#090810"/>
+  <svg x="7%" y="0" width="100%" height="39">
+    <g class="link">
+      <svg x="0" y="6" width="15" height="15" aria-hidden="true" class="s-down" viewBox="0 0 16 16" fill="none" stroke="#80f3ff" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.4"><path d="M8 1V10M4 6L8 10 12 6M2 10V14H14V10"/></svg>
+      <text x="21" y="18">Downloads</text>
+    </g>
+  </svg>
+  <line x2="100%" y1="39.5" y2="39.5" stroke="#3a314f"/>
 </svg>

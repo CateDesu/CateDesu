@@ -1,38 +1,55 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="840" height="116" viewBox="0 0 840 116" role="img" aria-label="NyaaTriggers Overlay, C#, FFXIV, Dalamud">
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="150" role="img" aria-label="NyaaTriggers Overlay, C#. Timelines and callouts inside FFXIV. Dalamud">
+  <style>
+    text { font: 13px 'Courier New', 'Liberation Mono', monospace; fill: #bcb9ce }
+    .title { font: 23px Baskerville, 'Palatino Linotype', Georgia, 'Noto Serif', 'Liberation Serif', serif; fill: #f2f0fa }
+    .description { font: 14px 'Trebuchet MS', 'Segoe UI', 'Noto Sans', sans-serif }
+    .code { fill: #73f6fb; font-size: 14px }
+    .medium, .small { display: none }
+    @media (max-width: 336px) {
+      .wide { display: none }
+      .medium { display: block }
+      .title { font-size: 20px }
+      .description { font-size: 13px }
+      text { font-size: 12px }
+    }
+    @media (max-width: 224px) {
+      .medium, .hatch { display: none }
+      .small { display: block }
+      .title { font-size: clamp(14px, 10.5vw, 19px) }
+      .description { font-size: clamp(11px, 8.6vw, 13px) }
+      text, .code { font-size: clamp(10px, 8vw, 12px) }
+    }
+  </style>
   <defs>
-    <linearGradient id="wash-overlay" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#5cf9ff" stop-opacity="0.15"/>
-      <stop offset="42%" stop-color="#5cf9ff" stop-opacity="0.03"/>
-      <stop offset="100%" stop-color="#09080e" stop-opacity="0"/>
+    <linearGradient id="wash" x2=".32" y2="1">
+      <stop stop-color="#73f6fb" stop-opacity=".07"/>
+      <stop offset=".8" stop-color="#73f6fb" stop-opacity="0"/>
     </linearGradient>
   </defs>
-  <rect x="0.5" y="0.5" width="839" height="115" fill="#09080e" stroke="#3b3257" stroke-width="1"/>
-  <rect x="1" y="1" width="838" height="114" fill="url(#wash-overlay)"/>
-  <rect x="1" y="1" width="3.5" height="114" fill="#5cf9ff"/>
-
-  <line x1="152" y1="12" x2="152" y2="104" stroke="#3b3257" stroke-width="0.9" opacity="0.75"/>
-  <line x1="28" y1="10" x2="28" y2="106" stroke="#3b3257" stroke-width="1" stroke-dasharray="2 3"/>
-  <path d="M 28 52 C 30 34, 42 22, 68 18" fill="none" stroke="#5cf9ff" stroke-width="1" opacity="0.48"/>
-  <circle cx="28" cy="58" r="6" fill="#09080e" stroke="#3b3257" stroke-width="1.1"/>
-  <circle cx="28" cy="58" r="2.8" fill="#5cf9ff"/>
-
-  <text x="50" y="51" font-family="'Courier New', 'Noto Sans Mono', 'Liberation Mono', monospace" font-size="20" fill="#f0eef7">03</text>
-  <text x="50" y="75" font-family="'Courier New', 'Noto Sans Mono', 'Liberation Mono', monospace" font-size="12.5" letter-spacing="0.4" fill="#5cf9ff">1.048628</text>
-
-  <path d="M 455 16 C 520 30, 580 16, 644 32" fill="none" stroke="#3b3257" stroke-width="0.9" stroke-dasharray="3 5" opacity="0.22"/>
-
-  <text x="172" y="42" font-family="Baskerville, 'Palatino Linotype', 'Book Antiqua', Georgia, 'Noto Serif', 'Liberation Serif', serif" font-size="22" fill="#f0eef7">NyaaTriggers Overlay<tspan fill="#5cf9ff">.</tspan></text>
-  <text x="172" y="70" font-family="'Trebuchet MS', 'Segoe UI', 'Noto Sans', sans-serif" font-size="15" fill="#aba8ba">Dalamud plugin for in-game timelines, callouts,</text>
-  <text x="172" y="92" font-family="'Trebuchet MS', 'Segoe UI', 'Noto Sans', sans-serif" font-size="15" fill="#aba8ba">and DPS meters</text>
-
-  <line x1="652" y1="12" x2="652" y2="104" stroke="#3b3257" stroke-width="0.9" opacity="0.75"/>
-
-  <rect x="672" y="23" width="144" height="30" fill="#12101c" stroke="#21747d" stroke-width="1"/>
-  <circle cx="688" cy="38" r="3.6" fill="#5cf9ff"/>
-  <text x="701" y="42.5" font-family="'Courier New', 'Noto Sans Mono', 'Liberation Mono', monospace" font-size="12.5" letter-spacing="0.4" fill="#f0eef7">C#</text>
-
-  <text x="672" y="79" font-family="'Trebuchet MS', 'Segoe UI', 'Noto Sans', sans-serif" font-size="13" fill="#aba8ba">FFXIV, Dalamud</text>
-
-  <path d="M 816 105 H 829 V 92" fill="none" stroke="#3b3257" stroke-width="1" opacity="0.75"/>
-  <path d="M 808 79 L 816 71 M 811 71 H 816 V 76" fill="none" stroke="#5cf9ff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect width="100%" height="150" fill="#090810"/>
+  <rect width="100%" height="150" fill="url(#wash)"/>
+  <text class="code" x="7%" y="25">03 <tspan fill="#8365a8">/</tspan> C#</text>
+  <svg class="hatch" x="78%" y="17" width="15%" height="7" viewBox="0 0 44 7">
+    <path stroke="#73f6fb" opacity=".75" d="M0 7l3-7M5 7l3-7M10 7l3-7M15 7l3-7M20 7l3-7M25 7l3-7M30 7l3-7M35 7l3-7M40 7l3-7"/>
+  </svg>
+  <g class="wide">
+    <text class="title" x="7%" y="62">NyaaTriggers Overlay<tspan dx="7" font-family="DejaVu Sans, sans-serif" font-size="14" fill="#73f6fb">↗</tspan></text>
+    <text class="description" x="7%" y="94">Timelines and callouts inside FFXIV.</text>
+    <text x="7%" y="121">Dalamud</text>
+  </g>
+  <g class="medium">
+    <text class="title" x="7%" y="49">NyaaTriggers</text>
+    <text class="title" x="7%" y="69">Overlay</text>
+    <text class="description" x="7%" y="93">Timelines and callouts</text>
+    <text class="description" x="7%" y="111">inside FFXIV.</text>
+    <text x="7%" y="135">Dalamud</text>
+  </g>
+  <g class="small">
+    <text class="title" x="7%" y="48">NyaaTriggers</text>
+    <text class="title" x="7%" y="67">Overlay</text>
+    <text class="description" x="7%" y="87">Timelines and</text>
+    <text class="description" x="7%" y="102">callouts inside</text>
+    <text class="description" x="7%" y="117">FFXIV.</text>
+    <text class="platform" x="7%" y="131">Dalamud</text>
+  </g>
 </svg>

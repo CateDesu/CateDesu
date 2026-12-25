@@ -383,6 +383,7 @@
     <rect x="796.4" y="107.4" width="12" height="12" fill="#211d36"/>
     <rect x="796.4" y="122.1" width="12" height="12" fill="#211d36"/>
     <rect x="796.4" y="136.8" width="12" height="12" fill="#211d36"/>
+    <rect x="796.4" y="151.5" width="12" height="12" fill="#211d36"/>
   </g>
   <g class="key" fill="#aaa5bf">
     <text x="32" y="207">Past year</text>

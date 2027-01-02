@@ -1,8 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="840" height="220" viewBox="0 0 840 220" role="img" aria-label="Cate, @CateDesu. Arch btw.">
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="220" viewBox="0 0 840 220" role="img" aria-label="Cate">
   <style>
     @media (max-width: 520px) {
-      g[font-family] { transform-origin: 42px 57px; transform: scale(1.65) }
-      .word { transform: translate(-8px, -22px) scale(1.28) }
+      .word { transform: translate(-8px, -31px) scale(1.28) }
       .gears { transform: translate(-130px, -23px) scale(1.17) }
     }
   </style>
@@ -16,14 +15,7 @@
   <rect width="840" height="220" fill="url(#night)"/>
   <path stroke="#9a7ee2" stroke-width="4" d="M0 0H840"/>
   <path stroke="#3a314f" d="M0 219.5H840"/>
-  <g font-family="'Courier New', 'Liberation Mono', monospace" font-size="18" letter-spacing=".4" fill="#80f3ff">
-    <text x="42" y="57">@CateDesu<tspan dx="12" fill="#c599ff">/</tspan></text>
-    <svg x="178" y="42" width="17" height="17" aria-hidden="true" class="s-arch" viewBox="0 0 16 16" fill="none" stroke="#80f3ff" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.4">
-    <path d="M8 1 1 15 6 13Q6 7 8 7T10 13L15 15Z"/>
-    </svg>
-    <text x="202" y="57">Arch btw</text>
-  </g>
-  <svg x="34" y="72" width="246" height="110" class="word" viewBox="38 106 194 87" role="img" aria-label="Cate" xmlns="http://www.w3.org/2000/svg">
+  <svg x="34" y="55" width="246" height="110" class="word" viewBox="38 106 194 87" role="img" aria-label="Cate" xmlns="http://www.w3.org/2000/svg">
     <g transform="rotate(-3 72.83 149.30)">
       <rect x="44.00" y="114.37" width="57.66" height="69.85" fill="#f0eef7"/>
       <path fill="#09080e" transform="translate(49.90 175.00) scale(0.07200 -0.07200)" d="M361 -10Q262 -10 194.0 36.0Q126 82 91.5 164.5Q57 247 57 358Q57 466 93.5 548.5Q130 631 201.5 677.5Q273 724 378 724Q480 724 530.0 692.0Q580 660 580 612Q580 580 555.0 561.0Q530 542 493 542Q493 573 482.0 602.5Q471 632 445.5 651.5Q420 671 376 671Q263 671 215.5 589.5Q168 508 168 358Q168 269 189.5 200.5Q211 132 257.0 94.0Q303 56 376 56Q449 56 490.5 81.5Q532 107 557 141Q565 136 570.5 126.5Q576 117 576 102Q576 77 553.0 51.0Q530 25 482.5 7.5Q435 -10 361 -10Z"/>

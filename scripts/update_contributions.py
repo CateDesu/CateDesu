@@ -13,7 +13,7 @@ import urllib.error
 import urllib.request
 
 USERNAME = os.environ.get("GITHUB_USERNAME", "CateDesu")
-OUT_PATH = pathlib.Path(__file__).resolve().parent.parent / "assets" / "contributions-dark.svg"
+OUT_PATH = pathlib.Path(__file__).resolve().parent.parent / "assets" / "contribution-calendar-violet.svg"
 
 QUERY = """
 query($login: String!) {
@@ -126,7 +126,7 @@ def render_svg(calendar: dict) -> str:
         '  <rect width="840" height="230" fill="#0b0914"/>',
         '  <path d="M0 .5H840" stroke="#3a314f"/>',
         '  <text class="title" x="32" y="52" fill="#f2f0fa">Contributions<tspan fill="#c599ff">.</tspan></text>',
-        '  <text class="note" x="808" y="52" text-anchor="end" fill="#bcb9ce">I have a lot of deleted history :3</text>',
+        '  <text class="note" x="808" y="52" text-anchor="end" fill="#bcb9ce">Some Repos Were Deleted</text>',
         '  <g>',
         *cells,
         '  </g>',

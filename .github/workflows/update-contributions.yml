@@ -35,12 +35,12 @@ jobs:
 
       - name: Commit updated graph
         run: |
-          if [ -z "$(git status --porcelain -- assets/contributions-dark.svg)" ]; then
+          if [ -z "$(git status --porcelain -- assets/contribution-calendar-violet.svg)" ]; then
             echo "No changes to commit."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/contributions-dark.svg
+          git add assets/contribution-calendar-violet.svg
           git commit -m "Update contribution graph"
           git pull --rebase --autostash origin main && git push

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="70" viewBox="0 0 840 70" role="img" aria-label="Discord">
+  <style>
+    @media (max-width: 520px) {
+      .link { transform-origin: 420px 35px; transform: scale(1.5) }
+    }
+  </style>
+  <rect width="840" height="70" fill="#090810"/>
+  <g class="link">
+    <svg x="345" y="26" width="18" height="18" aria-hidden="true" viewBox="0 0 16 16" fill="none" stroke="#80f3ff" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.4">
+      <path d="M4 12H1V2H15V12H8L4 15Z M5 7H5.1M8 7H8.1M11 7H11.1"/>
+    </svg>
+    <text x="420" y="44" text-anchor="middle" font-family="Baskerville, 'Palatino Linotype', Georgia, 'Noto Serif', 'Liberation Serif', serif" font-size="25" fill="#f2f0fa">Discord</text>
+    <svg x="479" y="28" width="14" height="14" aria-hidden="true" viewBox="0 0 16 16" fill="none" stroke="#80f3ff" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.4">
+      <path d="M3 13 13 3M3 3H13V13"/>
+    </svg>
+  </g>
+</svg>

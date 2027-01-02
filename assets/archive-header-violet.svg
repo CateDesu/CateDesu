@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="86" viewBox="0 0 840 86" role="img" aria-label="Programs. Worldline 1.048596">
+  <style>
+    @media (max-width: 520px) {
+      text { font-size: 50px }
+      .worldline { font-size: 32px }
+    }
+  </style>
+  <rect width="840" height="86" fill="#090810"/>
+  <text x="32" y="56" font-family="Baskerville, 'Palatino Linotype', Georgia, 'Noto Serif', 'Liberation Serif', serif" font-size="37" fill="#f2f0fa">Programs<tspan fill="#c599ff">.</tspan></text>
+  <text class="worldline" x="808" y="53" text-anchor="end" font-family="'Courier New', 'Liberation Mono', monospace" font-size="21" fill="#bcb9ce">1.048596</text>
+  <path d="M0 85.5H840" stroke="#3a314f"/>
+</svg>
